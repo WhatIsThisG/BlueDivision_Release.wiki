@@ -1,7 +1,7 @@
 A fan-made game for Blue archive heavily inspired by Tom Clancy's 'The Division'.
 
 ## Languages
-**English** | [한글](https://github.com/WhatIsThisG/BlueDivision_Release/wiki/%ED%95%9C%EA%B8%80) | [日本語](https://github.com/WhatIsThisG/BlueDivision_Release/wiki/%E6%97%A5%E6%9C%AC%E8%AA%9E)
+**English** | [한글](https://github.com/WhatIsThisG/BlueDivision_Release/wiki/%ED%95%9C%EA%B8%80) | [日本語](https://github.com/WhatIsThisG/BlueDivision_Release/wiki/%E3%83%96%E3%83%AB%E3%83%BC%E3%83%87%E3%82%A3%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3-Wiki)
 
 ## Keybinds
 
