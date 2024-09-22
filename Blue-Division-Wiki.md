@@ -1,9 +1,9 @@
 A fan-made game for Blue archive heavily inspired by Tom Clancy's 'The Division'.
 
-## Languages
+# Languages
 **English** | [한글](https://github.com/WhatIsThisG/BlueDivision_Release/wiki/%EB%B8%94%EB%A3%A8-%EB%94%94%EB%B9%84%EC%A0%84-%EC%9C%84%ED%82%A4) | [日本語](https://github.com/WhatIsThisG/BlueDivision_Release/wiki/%E3%83%96%E3%83%AB%E3%83%BC%E3%83%87%E3%82%A3%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3-Wiki)
 
-## Keybinds
+# Keybinds
 
 - **WASD** - Move
 - **Space** - Double tap to perform dodge, hold/tap to take cover/get out of the cover
@@ -19,13 +19,15 @@ A fan-made game for Blue archive heavily inspired by Tom Clancy's 'The Division'
 - **Tab** - Change the view (left/right)
 - **Esc** - Open/Close the menu
 
-## Update Log [1.01]
+# Update Log
+
+## 1.01
 
 - Fixed Various Bugs
 - New Mechanism: Shield Damage Threshold: Now most shields will have their own 'Threshold'. When you block the damage with your shield, the Threshold meter rises. If you block excessive damage and the Threshold limit has been reached, Your shield will start blocking only half of the damage.
 - Optimized Sukeban: Optimized Sukeban's mesh will now have half the vertices they used to have.
   
-### FireArms
+### Firearms
   
 - 2 New Skills, find them in the map!
 - A new gun, FOX-02 has came out! Yippee! It's a decent shotgun with narrow spread.
@@ -45,3 +47,15 @@ A fan-made game for Blue archive heavily inspired by Tom Clancy's 'The Division'
 - Added Chat speed and Motion Blur intensity slider.
 - Reworked English Translation. Credit to RagingAsn.
 - Added Japanese Translation(WIP). Credit to 粋刺(ikishi).
+
+## 1.02
+- Fixed various bugs
+
+### Firearms
+- Buffed Airi's SMG (13 -> 16 damage)
+
+### AIs
+- Now the enemies' stat increases every 3 wave instead of 5... yet the desc still says per 5 wave.
+- Fixed Moe (Again, this will be the final solution ig)
+- Fixed Hoshino's execution move can make you go through the vending machine.
+- Fixed Healers not actively healing allies.
