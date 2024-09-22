@@ -23,11 +23,14 @@ A fan-made game for Blue archive heavily inspired by Tom Clancy's 'The Division'
 
 ## 1.01
 
-- Fixed Various Bugs
 - New Mechanism: Shield Damage Threshold: Now most shields will have their own 'Threshold'. When you block the damage with your shield, the Threshold meter rises. If you block excessive damage and the Threshold limit has been reached, Your shield will start blocking only half of the damage.
 - Optimized Sukeban: Optimized Sukeban's mesh will now have half the vertices they used to have.
+
+### Bugs
+
+- Fixed Various Bugs
   
-### Firearms
+### Equipment
   
 - 2 New Skills, find them in the map!
 - A new gun, FOX-02 has came out! Yippee! It's a decent shotgun with narrow spread.
@@ -49,13 +52,50 @@ A fan-made game for Blue archive heavily inspired by Tom Clancy's 'The Division'
 - Added Japanese Translation(WIP). Credit to 粋刺(ikishi).
 
 ## 1.02
+
+### Bugs
+
 - Fixed various bugs
 
-### Firearms
+### Equipment
+
 - Buffed Airi's SMG (13 -> 16 damage)
 
 ### AIs
+
 - Now the enemies' stat increases every 3 wave instead of 5... yet the desc still says per 5 wave.
 - Fixed Moe (Again, this will be the final solution ig)
 - Fixed Hoshino's execution move can make you go through the vending machine.
 - Fixed Healers not actively healing allies.
+
+## 1.03
+
+- Overhauled overload effect: Now it is a buff instead of accessing your base damage values, which means it no longer gets bugged and permanently reduces your dmg.
+- New thing in Cheat engine :skull:
+
+### AIs
+- Added a new sukeban variant: LMG Sukeban, it has better firepower than normal sukebans, but quite inaccurate and needs long time to take aim.
+- Buffed Koharu, now she's more cuter than previous version.
+
+## 1.04
+
+- Redesigned Momotalk, now it is more comfortable to see)
+
+### Bugs
+
+- Fixed various bugs.
+- Fixed the weird bullet hole on close hits.
+- Fixed the translation missing issue (Especially the momotalk's 'Error!')
+
+### Equipment
+
+- Yukino's Rifle, FOX-01, now has a new weapon skill. It will pull out a sidearm for rapid fire.
+- Atsuko's heal drone is now nerfed. (Heal radius is decreased by 33%, and the cooldown is increased by 50%)
+- Atsuko's heal drone and Yuuka's calculator can now be picked up several times instead of disappearing.
+
+### Ais
+
+- Hina will now have command ability, she will take care of the injured. (EXPERIMENTAL)
+- Yukino's AI is now improved. She will perform dodge whenever you try to shoot her.
+- Rebalanced some medics.
+- Koharu is now even cuter.
