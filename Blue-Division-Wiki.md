@@ -1,4 +1,3 @@
-Welcome to the BlueDivision_Release wiki!
 A fanmade Blue Archive game heavily inspired by 'Tom Clancy's The Division.'
 
 
