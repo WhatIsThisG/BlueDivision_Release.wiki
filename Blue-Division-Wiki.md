@@ -99,3 +99,42 @@ A fan-made game for Blue archive heavily inspired by Tom Clancy's 'The Division'
 - Yukino's AI is now improved. She will perform dodge whenever you try to shoot her.
 - Rebalanced some medics.
 - Koharu is now even cuter.
+
+## 1.1
+- Hoshino's secret shop is now expanded, also Fuuka moved to somewhere safe...
+
+### Equipment
+
+- *Weapon Rebalancing*
+ - **FOX-01** & **FOX-02** are now sold at the Black Market instead of being available in the player's armory from the start.
+ - The special weapon pairing **(Eye of Horus + Tactical Shield)**'s weapon skill has been reworked to be an armor plate replacement animation instead, which heals you and grants heavy dmg resistance for a brief period. Cooldown has been increased (15s -> 35s)
+ - Airi's SMG **'Sweet Dessert'** has been buffed to have greater damage and reduced recoil
+ - Azusa's AR, **'Et Omnia Vanitas'** has also been buffed to have less recoil, better damage, and faster fire rate.
+
+- *New Weapons*
+ - Hoshino's pistol, **'Ceretta 92'** is now on sale at the Black market. Armed with decent stats all around, it's capable of dealing incredible burst damage, but suffers from heavy recoil.
+ - Mine's Shotgun,** 'Proof of Rescue'** can now be bought at the Black Market as well. It deals the highest damage-per-shot and comes paired with a shield. However, it has horrible accuracy at long ranges and a sluggish rate of fire.
+ - Atsuko's SMG, **'Scorpius'** has been added. Boasting a devastating rate of fire and equally high recoil, it can be modified to have a high number of attachments. The location where the weapon can be obtained is... unknown! Go out and find it!
+
+### New Content
+
+- A new Player VS Students gamemode, **'Operation Drill'** is available to play! Fight against teams of students that used to fight alongside you, with unique enemies on Wave 20 / 40.
+
+- The HUD has been revamped. Now it has greater visibility, displays information more clearly, and more!
+- A New Main Menu is here, as well as brand new loading screen comics! Check 'em out!
+- The new EX skill is here, in default! This is WIP once, so please make sure you enjoy it before it changes.
+- Do them a favor! 'Trust Value' has been implemented. It doesn't have much impact for now. Be nice to them, or they will hate you. :(
+- Don't be bored during loading! 4 loading comics are added! (Special thanks to Sam Zero)
+
+### AIs
+
+- The player is less likely to be targeted by AIs compared to allies.
+- Fixed AIs passing through some obstacles
+- Now 'Anubis' will have more aggressive health scaling by allies. (+100 hp, x91% resistance per ally -> +250(scaled by difficulty) hp, x85% resistance per ally)
+
+### Bugs
+
+- Various bug fixes
+- Fixed Weird navmesh. Now hoshi doesn't pierce walls.
+- Fixed the bug where it makes you take cover in the wrong direction if too close to the cover.
+- The Hoshi is in midair. Don't care 'bout her, she won't hurt you.
