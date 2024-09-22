@@ -18,3 +18,30 @@ A fan-made game for Blue archive heavily inspired by Tom Clancy's 'The Division'
 - **P** - Change the mob's model
 - **Tab** - Change the view (left/right)
 - **Esc** - Open/Close the menu
+
+## Update Log [1.01]
+
+- Fixed Various Bugs
+- New Mechanism: Shield Damage Threshold: Now most shields will have their own 'Threshold'. When you block the damage with your shield, the Threshold meter rises. If you block excessive damage and the Threshold limit has been reached, Your shield will start blocking only half of the damage.
+- Optimized Sukeban: Optimized Sukeban's mesh will now have half the vertices they used to have.
+  
+### FireArms
+  
+- 2 New Skills, find them in the map!
+- A new gun, FOX-02 has came out! Yippee! It's a decent shotgun with narrow spread.
+- Nerfed Penetrating Weapons: Now piercing 'Thick Walls' (Buildings which the camera can't pass through) or 'Bullet-Proof Gears' will additionally halve the bullet's damage, and normal walls, such as covers and obstacles, will multiply 0.7 to the bullet's damage. This will apply separately from the default damage multiplied by 0.85 on penetration. For example, penetrating 1 building will make the bullet only deal 42.5% of its base damage. (0.85 x 0.5 = 0.425)
+- Nerfed FOX-01 (13 -> 12 damage. Since Yukino uses this gun too, her damage is also nerfed.)
+  
+### AIs
+  
+- Increased Yukino's sidearm's damage. (25 -> 30)
+- Aris now no longer sees enemies through the wall. However, her bullet can still pass through the walls.
+- Kurumi now joined the FOX Squad. She's a tough tank, capable of blinding enemies who try to get close. Moreover, she's immune to Hoshino's execution step, so be aware of her.
+  
+### Etc
+  
+- Decreased Ally's spawn chance and limit. Now it has 7.5% chance (15% previously) to get normal student and the ally limit increases every 10 wave instead of 5. Special ally chance remains the same.
+- Decreased the chance of [REDACTED] to spawn from 0.1% to 0.01%.
+- Added Chat speed and Motion Blur intensity slider.
+- Reworked English Translation. Credit to RagingAsn.
+- Added Japanese Translation(WIP). Credit to 粋刺(ikishi).
