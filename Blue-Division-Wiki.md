@@ -1,5 +1,4 @@
-A fanmade Blue Archive game heavily inspired by 'Tom Clancy's The Division.'
-
+A fan-made game for Blue archive heavily inspired by Tom Clancy's 'The Division'.
 
 ## Languages
 **English** | [한글](https://github.com/WhatIsThisG/BlueDivision_Release/wiki/korean) | [日本語](https://github.com/WhatIsThisG/BlueDivision_Release/wiki/japanese)
