@@ -3,7 +3,7 @@
 このゲームはMassive Entertainment開発、UBIソフト発売のTPSゲーム「ディビジョン」に強く影響されたブルーアーカイブのファンメイドの二次創作の作品です。
 
 ## 言語
-[English](https://github.com/WhatIsThisG/BlueDivision_Release/wiki/Blue-Division-Wiki) | [한글](https://github.com/WhatIsThisG/BlueDivision_Release/wiki/%ED%95%9C%EA%B8%80) | **日本語**
+[English](https://github.com/WhatIsThisG/BlueDivision_Release/wiki/Blue-Division-Wiki) | [한글](https://github.com/WhatIsThisG/BlueDivision_Release/wiki/%EB%B8%94%EB%A3%A8-%EB%94%94%EB%B9%84%EC%A0%84-%EC%9C%84%ED%82%A4) | **日本語**
 
 ## 操作方法
 
